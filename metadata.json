@@ -1,0 +1,6 @@
+{
+  "name": "Tundra Concept",
+  "description": "Interactive 3D showcase and landing page for the Tundra widebody electric off-road SUV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
